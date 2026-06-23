@@ -1,0 +1,229 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h3>soal 12a</h3> 
+<div style="display: flex; flex-direction: row;">
+    <div style="background-color: lightblue; width: 200px ;">200px</div>
+    <div style="background-color: lightpink; width: 75px ;">75px</div>
+</div>  
+
+<h3>soal 12b</h3>
+<div style="display: flex; flex-direction: row;">
+    <div style="background-color: lightblue; width: 50px ;">item1</div>
+    <div style="background-color: lightpink; flex: 1;">item2</div>
+    <div style="background-color: lightblue; width: 75px ;">item3</div>
+</div>
+
+<h3>soal 12c</h3>
+<div style="display: flex; justify-content: space-between;">
+    <div style="background-color: lightpink;">item2</div>
+    <div style="background-color: lightpink;">item2</div>
+    <div style="background-color: lightpink;">item2</div>
+    <div style="background-color: lightpink;">item2</div>
+</div>
+
+<h3>soal 12d</h3>
+<div style="display: flex; justify-content: space-between; border: 1px solid rgb(203, 203, 203); height: 50px; align-items: center;">
+    <div style="background-color: lightpink;">item2</div>
+    <div style="background-color: lightpink;">item2</div>
+</div>
+
+<h3>soal 12e</h3>
+<div class="nemo">
+    <div class="buntal">
+        <p class="indomie">Home</p>
+        <button class="sarimi">14</button>
+    </div>
+
+    <div class="buntal">
+        <p class="indomie">Notifications</p>
+        <button class="sarimi">3</button>
+    </div>
+
+    <div class="buntal">
+        <p class="indomie">Messages</p>
+        <button class="sarimi">5</button>
+    </div>
+</div>
+
+
+<h3>soal 12f</h3>
+    <div class="pillow">
+        <p class="home">Home</p>
+        <input type="text" class="ubi" placeholder="Search">
+        <button class="download">download</button>
+    </div>
+
+<h3>soal 12g</h3>
+<div class="container">
+    <div class="ch">
+        <img src="ppphainon.jpg" class="phai">
+            <div class="keju">
+                <p class="pienon">phainon</p>
+                <p class="pienorm">The Nameless</p> 
+                <p class="painon">3350336</p>
+            </div>
+        <button class="follow">Follow</button>
+    </div>
+
+    <div class="ch">
+        <img src="Похититель пламени.jpg" class="phai">
+            <div class="keju">
+                <p class="pienon">NeiKos496</p>
+                <p class="pienorm">Flame Reaver</p> 
+                <p class="painon">3350336</p>
+            </div>
+        <button class="follow">Follow</button>
+    </div>
+
+
+    <div class="ch">
+        <img src="_✧.jpg" class="phai">
+            <div class="keju">
+                <p class="pienon">Khaslana</p>
+                <p class="pienorm">The Dawn</p> 
+                <p class="painon">3350336</p>
+            </div>
+        <button class="follow">Follow</button>
+    </div>
+
+</div>
+<style>
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 300px;
+        padding: 10px;
+        background: white;
+    }
+
+    .ch {
+        display: flex;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .phai {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .keju {
+        display: flex;
+        flex-direction: column;
+        margin-left: 10px;
+    }
+
+    .pienon {
+        margin: 0;
+        font-weight: bold;
+        font-size: 14px;
+        color: black;
+    }
+
+    .pienorm,
+    .painon {
+        margin: 2px 0;
+        color: gray;
+        font-size: 13px;
+    }
+
+    .follow {
+        margin-left: auto;
+        border: none;
+        background-color: rgb(24, 119, 242);
+        color: white;
+        width: 70px;
+        height: 34px;
+        border-radius: 6px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    
+    .nemo {
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+        border: 1px solid rgb(186, 186, 186);
+        border-radius: 5px;
+        width: 220px;
+        padding: 4px;
+    }
+
+    .buntal {
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        align-items: center;
+    }
+
+    .indomie {
+        font-size: 12px;
+        margin: 0;
+
+
+    }
+
+    .sarimi {
+         margin-left: auto;
+        border: none;
+        width: 35px;
+        height: 20px;
+        background: rgb(29, 110, 240);
+        color: white;
+        border-radius: 12px;
+    }
+
+    .pillow {
+        display: flex; 
+        flex-direction: row;
+        background-color: rgb(149, 91, 192);
+        gap: 30px;
+        padding-left: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        width: 600px;
+        height: 45px;
+    }
+
+    .home {
+        color: white;
+        font-weight: bold;
+        font-size: 11px;
+        margin-top: 16px;
+    }
+
+    .ubi {
+        border: none;
+        border-radius: 100px;
+        width: 400px;
+        height: 25px;
+        margin-top: 11px;
+    
+    }
+
+    .ubi::placeholder {
+        font-size: 10px;
+        padding-left: 10px;   
+    }
+
+    .download {
+        background-color: rgb(149, 91, 192) ;
+        color: white;
+        border: 1px solid white;
+        width: 90px;
+        height: 35px;
+        margin-top: 5px;
+        margin-left: 10px;
+    }
+    
+    
+</style>
+</body>
+</html>

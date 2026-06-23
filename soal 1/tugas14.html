@@ -1,0 +1,256 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="kangkung">
+        <div class="bayam">
+            <img src="ppphainon.jpg" class="toge">
+            <span class="sawi">Phainon</span>
+        </div>
+        <div class="kubis">
+            <button class="wortel">Add Friend</button>
+            <button class="tomat">Message</button>
+        </div>
+    </div>
+
+    <div class="bakso">
+        <div class="siomay">
+            <img src="Phainon.jpg" class="tahu">
+            <img src="_✧.jpg" class="tahu">
+            <img src="Phainon.jpg" class="tahu">
+        </div>
+        <div class="telur">
+            <div class="kentang">
+                <span>INFO</span>
+                <span>+</span>
+            </div>
+            <div class="bumbu">
+                <p class="kecap"># new-videos</p>
+                <p class="kecap"># updates</p>
+                <p class="kecap"># faq</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="seblak">right sidebar</div>
+
+    <div class="cilok">bottom-right</div>
+
+    <div class="soto">
+        <div class="rawon">
+            <h2 class="gulai">Modal Title</h2>
+            <p class="rendang">This is a modal</p>
+            <button class="opor">Close</button>
+        </div>
+    </div>
+
+    <style>
+    body {
+        height: 3000px;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f0f2f5;
+    }
+
+    body p, body h2 {
+        margin: 0;
+    }
+
+    .kangkung {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 50px;
+        background-color: white;
+        box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.15);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 16px;
+        box-sizing: border-box;
+        z-index: 100;
+    }
+
+    .bayam {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .toge {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .sawi {
+        font-weight: bold;
+        font-size: 15px;
+        color: black;
+    }
+
+    .kubis {
+        display: flex;
+        gap: 8px;
+    }
+
+    .wortel {
+        background-color: #1877f2;
+        color: white;
+        border: none;
+        padding: 6px 12px;
+        border-radius: 4px;
+        font-weight: bold;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .tomat {
+        background-color: #e4e6eb;
+        color: black;
+        border: none;
+        padding: 6px 12px;
+        border-radius: 4px;
+        font-weight: bold;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .bakso {
+        position: fixed;
+        top: 50px;
+        bottom: 0;
+        left: 0;
+        display: flex;
+        z-index: 80;
+    }
+
+    .siomay {
+        width: 72px;
+        background-color: #202225;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 12px;
+        gap: 8px;
+    }
+
+    .tahu {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+        cursor: pointer;
+    }
+
+    .telur {
+        width: 160px;
+        background-color: #2f3136;
+        color: #8e9297;
+        display: flex;
+        flex-direction: column;
+        padding: 14px;
+        box-sizing: border-box;
+        gap: 16px;
+    }
+
+    .kentang {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        font-weight: bold;
+        color: #ffffff;
+    }
+
+    .bumbu {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .kecap {
+        cursor: pointer;
+    }
+
+    .kecap:hover {
+        color: #ffffff;
+    }
+
+    .seblak {
+        position: fixed;
+        top: 50px;
+        right: 0;
+        bottom: 0;
+        width: 100px;
+        background-color: green;
+        color: white;
+        text-align: center;
+        padding-top: 10px;
+        font-size: 14px;
+        z-index: 70;
+    }
+
+    .cilok {
+        position: fixed;
+        bottom: 20px;
+        right: 120px;
+        background-color: black;
+        color: white;
+        padding: 6px 10px;
+        font-size: 14px;
+        z-index: 90;
+    }
+
+    .soto {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background-color: rgba(0, 0, 0, 0.8);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 200;
+    }
+
+    .rawon {
+        background-color: white;
+        padding: 24px 32px;
+        border-radius: 8px;
+        width: 320px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .gulai {
+        font-size: 24px;
+        font-weight: bold;
+        color: #111;
+    }
+
+    .rendang {
+        font-size: 16px;
+        color: rgb(50, 50, 50);
+        margin-bottom: 4px;
+    }
+
+    .opor {
+        align-self: flex-start;
+        padding: 6px 14px;
+        font-size: 14px;
+        background-color: white;
+        border: 1px solid rgb(180, 180, 180);
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    </style>
+</body>
+</html>
